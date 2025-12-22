@@ -5,6 +5,7 @@ using DotNetPractice1.ControlFlow.Level2;
 using DotNetPractice1.ControlFlow.Level3;
 using DotNetPractice1.Arrays.Level1;
 using DotNetPractice1.Arrays.Level2;
+using DotNetPractice1.Methods.Level1;
 
 class Practice
 {
@@ -81,7 +82,8 @@ class Practice
         //Practice6.Q8_FactorsArray();
         //Practice6.Q9_Copy2Dto1D();
         //Practice6.Q10_FizzBuzzArray();
-        Practice7.Q1_EmployeeBonus();
+        //Practice7.Q1_EmployeeBonus();
+        PracticeLevel1Menu.Start();
 
 
 
